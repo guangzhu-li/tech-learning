@@ -6,16 +6,13 @@
 
 ## 工具索引
 
-| 工具 | 内容 | 说明 | 状态 |
-| --- | --- | --- | --- |
-| vika（维格表） | [学习资源](vika/learning-resources.md) | 官方帮助中心、API 文档、入门教程、进阶实战 | 已整理 |
-| IOTO | [框架与插件](ioto/README.md) | Obsidian「李IOTO」体系、插件与更新 | 整理中 |
-| Skill | [Skill 清单](skills/README.md) | 已装技能、用法与资料 | 待补 |
-
-## 相关仓库（fork，仅链接引用）
-
-- [ioto-update](https://github.com/guangzhu-li/ioto-update) — Plugin For IOTO Framework Update
-- [ioto-tasks-center](https://github.com/guangzhu-li/ioto-tasks-center) — IOTO 任务中心
+| 条目 | 类型 | 内容 | 说明 | 状态 |
+| --- | --- | --- | --- | --- |
+| vika（维格表） | 工具笔记 | [学习资源](vika/learning-resources.md) | 官方帮助中心、API 文档、入门教程、进阶实战 | 已整理 |
+| IOTO | 工具笔记 | [框架与插件](ioto/README.md) | Obsidian「李IOTO」体系、插件与更新 | 整理中 |
+| Skill | 工具笔记 | [Skill 清单](skills/README.md) | 已装技能、用法与资料 | 待补 |
+| [ioto-update](https://github.com/guangzhu-li/ioto-update) | 插件（fork） | IOTO Update v2.2.4 | IOTO 框架更新插件，仅链接引用 | 已收藏 |
+| [ioto-tasks-center](https://github.com/guangzhu-li/ioto-tasks-center) | 插件（fork） | IOTO Tasks Center v2.2.3 | Obsidian 任务文件管理，仅链接引用 | 已收藏 |
 
 ## 使用约定
 
